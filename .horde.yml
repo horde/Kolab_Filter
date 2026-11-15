@@ -14,10 +14,10 @@ authors:
     active: true
     role: lead
 version:
-  release: 0.3.0
+  release: 0.4.0-alpha
   api: 0.1.0
 state:
-  release: stable
+  release: alpha
   api: beta
 license:
   identifier: LGPL-2.1-only
